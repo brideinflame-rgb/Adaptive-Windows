@@ -7,6 +7,7 @@
 // @version         1.0.0
 // @author          Thiago Silva
 // @github          https://github.com/brideinflame-rgb
+// @include         windhawk-mod-elevated.exe
 // @include         windhawk.exe
 // @compilerOptions -ldwmapi -luser32 -lgdi32 -lshell32 -lshcore
 // ==/WindhawkMod==
